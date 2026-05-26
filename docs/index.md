@@ -5,3 +5,4 @@
 - [操作手册](./howto/index.md)
 - [cmake语法](./cmake/index.md)
 - [Lisp语言](./lisp/index.md)
+- [Git](./git/index.md)
