@@ -72,5 +72,5 @@ AI 完成处理后，应明确说明：
 可直接对 AI 使用类似下面的指令：
 
 ```text
-按 DOC_PREVIEW_PROMPT.md 检查并修复 docs/language/2026053000_最小编程语言.md
+按 AI_WORKFLOWS/markdown-preview-check.md 检查并修复 docs/language/2026053000_最小编程语言.md
 ```
